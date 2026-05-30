@@ -1,0 +1,6 @@
+{
+  "name": "Growthify - Business Growth Platform",
+  "description": "Premium digital services, web development, WhatsApp automation, ads, and lead generation for local Indian businesses by Satya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
